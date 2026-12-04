@@ -37,3 +37,7 @@ Le relazioni sono scritte in Markdown per Pandoc e compilate con XeLaTeX, ad ese
 cd relazione
 pandoc brca_Cox_relazione.md -o brca_Cox_relazione.pdf --pdf-engine=xelatex --syntax-definition=stata.xml
 ```
+
+## Licenza
+
+Il do-file è rilasciato con licenza MIT (file `LICENSE`). Il dataset `brca.dta` è materiale del corso e non è coperto dalla licenza.
